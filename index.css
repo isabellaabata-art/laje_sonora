@@ -24,16 +24,16 @@ body {
     font-family: "Archivo", Arial, sans-serif;
     font-size: 17px;
     line-height: 1.55;
+    
 }
 
-a {
+a{
     color: inherit;
 }
 
-h1,
-h2,
-h3 {
-    font-family: "Big Shoulders", "Arial Narrow", sans-serif;
+
+h1,h2,h3 {
+    font-family: var(--fonte-cartaz);
     font-weight: 900;
     line-height: 0.95;
 }
@@ -41,7 +41,7 @@ h3 {
 .conteudo {
     max-width: 1200px;
     margin-inline: auto;
-    margin-inline: 32px;
+    padding-inline: 32px;
 
 }
 
@@ -64,6 +64,7 @@ h3 {
 .menu{
     display: flex;
     gap: 36px;
+    
 
 a{
     font-weight: 600;
@@ -99,8 +100,8 @@ border-bottom-color:var(--fita);
 .cartaz-principal{
 background-color: var(--caixa-dagua);
 color: var(--branco);
-flex:2;
-
+flex: 2;
+}
 h1{
 
     font-size: 132px;
@@ -110,23 +111,24 @@ h1{
 
 .cartaz-lateral{
     background-color: var(--fita);
-    flex:1;
+    flex: 1;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     gap: 32px;
-    align-items: flex-start;
-}
+    
 
+}
 .cartaz-lateral p{
 
-    font-family: 22px;
+    font-size: 22px;
     font-weight: 600;
     line-height: 1.3;
     
 }
 
-}
+
+
 
 .botao{
     background-color: var(--tinta);
@@ -165,12 +167,12 @@ margin-top: 96px;
 .cards{
     display: flex;
     flex-wrap: wrap;
-    margin: 24px;
+    gap: 24px;
 }
 
 .card{
     background-color: var(--branco);
-    border: 1px solid var(--tinta);
+    border: 3px solid var(--tinta);
     flex: 1 1 340px;
 
     
@@ -210,19 +212,22 @@ padding-top: 16px;
 border-top: 2px solid var(--concreto-escuro);
 font-weight: 600;
 font-size: 15px;
+display: flex;
+justify-content: space-between;
 
 }
 
 .passos{
-    display: block;
-    margin-inline: 24px;
+    display: flex;
+    gap: 24px;
+    
 
 }
 
 .passo{
  border-top: 6px solid var(--tinta);
  padding-top: 20px;
- 
+ flex: 1;
 
 }
 
@@ -250,12 +255,12 @@ color: var(--caixa-dagua);
 
 .rodape-colunas{
     display: flex;
-margin-inline: 40px;
+    flex-direction: row;
+    gap: 40px;
 }
 
 .rodape-coluna{
-    display: flex;
-    margin-inline: 40px;
+    flex:1;
 }
 
 .rodape h4{
